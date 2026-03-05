@@ -8,7 +8,6 @@
 - 🌱 Atualmente estudando **Python, SQL e Análise de Dados**
 - 💻 Desenvolvendo projetos com **Python, Streamlit e JavaScript**
 - 🎯 Buscando **estágio ou vaga júnior em TI**
-- 📊 Interesse em **Desenvolvimento, Suporte Técnico e Dados**
 
 ---
 
